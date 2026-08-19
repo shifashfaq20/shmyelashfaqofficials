@@ -1,0 +1,108 @@
+WHERE YOUR PHOTOGRAPHS GO
+shmyel Ashfaq Officials
+
+
+THERE ARE THREE FOLDERS. THAT IS ALL.
+
+    images/dresses/     the twelve pieces in the collection
+    images/craft/       the six handwork close-ups
+    images/diaries/     the four client diary stories
+
+
+THE FASTEST WAY — no building, no code
+
+Open the LIVE website folder (the one you unzip from
+shmyel-website-LIVE.zip). Inside it you will find the same three folders.
+
+Save your photograph over the placeholder that already has the name you want,
+keeping the filename exactly the same. Then upload the folder again.
+
+That is it. The new photograph is live. You do not need to run anything.
+
+
+---------------------------------------------------------------------------
+DRESSES  —  images/dresses/  —  1200 x 1600 pixels (tall, 3:4)
+---------------------------------------------------------------------------
+
+Each piece has three photographs:
+
+    dress-01-1.jpg    full length, head to hem
+    dress-01-2.jpg    embellishment detail, macro
+    dress-01-3.jpg    back, or the piece in movement
+
+The middle number is which piece:
+
+    01  Zarnigar      Bridal
+    02  Mehtab        Bridal
+    03  Shab-e-Noor   Bridal
+    04  Gulzar        Formal
+    05  Sarmaya       Formal
+    06  Sadaf         Formal
+    07  Chandni       Party
+    08  Aatish        Party
+    09  Naqsh         Made-to-measure
+    10  Rida          Made-to-measure
+    11  Barg          Made-to-measure
+    12  Silsila       Made-to-measure
+
+So Mehtab's full-length photograph is  dress-02-1.jpg
+
+36 files in total. Every one of them already exists as a placeholder with the
+instructions written on the image itself.
+
+
+---------------------------------------------------------------------------
+CLIENT DIARIES  —  images/diaries/  —  1400 x 1000 pixels (wide, landscape)
+---------------------------------------------------------------------------
+
+Each story has three photographs:
+
+    diary-01-1.jpg    the big one at the top
+    diary-01-2.jpg    small, left
+    diary-01-3.jpg    small, right
+
+    01  The December bride
+    02  A dupatta that had to hang
+    03  Eleven days early
+    04  Her grandmother's katan
+
+12 files in total.
+
+
+---------------------------------------------------------------------------
+HANDWORK  —  images/craft/  —  1000 x 1000 pixels (square)
+---------------------------------------------------------------------------
+
+    craft-01.jpg   Zardozi
+    craft-02.jpg   Dabka
+    craft-03.jpg   Kundan
+    craft-04.jpg   Aari
+    craft-05.jpg   Naqshi
+    craft-06.jpg   Moti & sitara
+
+Shoot these very close — close enough that one stone fills a good part of the
+frame. 6 files.
+
+
+---------------------------------------------------------------------------
+A FEW RULES THAT MATTER
+---------------------------------------------------------------------------
+
+  - Keep the filename EXACTLY as it is, including the .jpg
+  - Save as JPEG, not PNG or HEIC
+  - Keep each file under about 400 KB or the site gets slow on phones
+  - Shoot every dress at the same tall shape so the gallery stays even
+  - Nothing is cropped — what you shoot is what shows
+
+
+IF YOU ONLY HAVE ONE PHOTOGRAPH OF A PIECE
+
+Add just the -1 file. Then open lib/dresses.js in the SOURCE folder, find that
+piece, and change
+
+    frames: frames('05', 'a short description'),
+to
+    frames: frames('05', 'a short description', 1),
+
+The arrows, the thumbnails and the hover swap all disappear on their own.
+(This one change does need the source folder and a rebuild.)
